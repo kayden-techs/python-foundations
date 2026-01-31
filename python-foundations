@@ -1,0 +1,21 @@
+python-foundations/
+│
+├── README.md
+│
+├── basics/
+│   ├── variables.py
+│   ├── data_types.py
+│   ├── strings.py
+│
+├── control_flow/
+│   ├── if_else.py
+│   ├── loops.py
+│
+├── functions/
+│   ├── functions_intro.py
+│
+├── concurrency/
+│   ├── race_condition.py
+│
+└── notes/
+    └── concepts.md
